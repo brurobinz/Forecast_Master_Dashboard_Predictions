@@ -1,0 +1,62 @@
+{
+  "seed_timestamp": "2025-05-30 00:00:00",
+  "paths": {
+    "models_dir": "D:\\energy-forecast-demo\\artifacts\\models",
+    "seed_file": "D:\\energy-forecast-demo\\artifacts\\inputs\\forecast_seed.csv",
+    "seed_meta_file": "D:\\energy-forecast-demo\\artifacts\\inputs\\forecast_seed_metadata.json",
+    "feature_table_file": "D:\\energy-forecast-demo\\artifacts\\inputs\\forecast_feature_table.csv",
+    "history_file": "D:\\energy-forecast-demo\\artifacts\\inputs\\last_48h_history.csv",
+    "output_debug_csv": "D:\\energy-forecast-demo\\artifacts\\reports\\debug_negative_forecast_xgb_72h.csv",
+    "feature_diag_csv": "D:\\energy-forecast-demo\\artifacts\\reports\\debug_seed_feature_diagnostics.csv",
+    "important_feature_diag_csv": "D:\\energy-forecast-demo\\artifacts\\reports\\debug_seed_important_feature_diagnostics.csv",
+    "negative_feature_diag_csv": "D:\\energy-forecast-demo\\artifacts\\reports\\debug_negative_models_top_features.csv"
+  },
+  "counts": {
+    "total_models": 72,
+    "load_ok": 72,
+    "predict_ok": 72,
+    "negative_raw_predictions": 26,
+    "models_with_missing_features": 0,
+    "bad_seed_features": 0
+  },
+  "history_summary": {
+    "history_count": 48,
+    "history_min": 1304.0,
+    "history_max": 4694.4,
+    "history_mean": 2703.8620833333334,
+    "history_std": 1141.199927258509,
+    "last_actual": 1357.13
+  },
+  "negative_horizons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    70,
+    71,
+    72
+  ],
+  "top_bad_seed_features": [],
+  "auto_conclusions": [
+    "Có raw prediction âm nhưng seed không lệch mạnh khỏi feature table. Khả năng cao do bản thân model direct multi-horizon chưa ổn định hoặc quality kém ở các horizon này."
+  ]
+}

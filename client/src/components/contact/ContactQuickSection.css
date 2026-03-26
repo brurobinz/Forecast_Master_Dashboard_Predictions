@@ -1,0 +1,348 @@
+.contact-quick {
+  width: 100%;
+  margin-top: 44px;
+}
+
+.contact-quick__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 26px;
+  flex-wrap: wrap;
+}
+
+.contact-quick__eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.contact-quick__heading {
+  margin: 0;
+  color: #0f172a;
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.contact-quick__intro {
+  max-width: 520px;
+  margin: 0;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.contact-quick__grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1.05fr 1.05fr;
+  gap: 18px;
+}
+
+.contact-quick__col {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-quick__card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  text-decoration: none;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+  will-change: transform;
+}
+
+.contact-quick__card:hover {
+  transform: translateY(-5px);
+  text-decoration: none;
+}
+
+.contact-quick__card--small {
+  min-height: 118px;
+  background: linear-gradient(180deg, #f8fbff 0%, #f1f5fb 100%);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.05);
+  padding: 22px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.contact-quick__card--small:hover {
+  box-shadow: 0 20px 34px rgba(15, 23, 42, 0.1);
+  border-color: rgba(37, 99, 235, 0.22);
+}
+
+.contact-quick__card--hero,
+.contact-quick__card--feature,
+.contact-quick__card--hero-secondary {
+  min-height: 264px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
+}
+
+.contact-quick__card--hero:hover,
+.contact-quick__card--feature:hover,
+.contact-quick__card--hero-secondary:hover {
+  box-shadow: 0 24px 46px rgba(15, 23, 42, 0.16);
+}
+
+.contact-quick__image-wrap {
+  position: absolute;
+  inset: 0;
+}
+
+.contact-quick__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.contact-quick__card--hero:hover .contact-quick__image,
+.contact-quick__card--feature:hover .contact-quick__image,
+.contact-quick__card--hero-secondary:hover .contact-quick__image {
+  transform: scale(1.05);
+}
+
+.contact-quick__overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(15, 23, 42, 0.1) 0%, rgba(15, 23, 42, 0.56) 100%);
+}
+
+.contact-quick__content {
+  position: relative;
+  z-index: 2;
+}
+
+.contact-quick__card--small .contact-quick__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.contact-quick__card--hero .contact-quick__content,
+.contact-quick__card--feature .contact-quick__content,
+.contact-quick__card--hero-secondary .contact-quick__content {
+  position: absolute;
+  left: 26px;
+  right: 26px;
+  bottom: 24px;
+  color: #ffffff;
+}
+
+.contact-quick__label {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+.contact-quick__card--small .contact-quick__label {
+  color: #7c8798;
+}
+
+.contact-quick__card--hero .contact-quick__label,
+.contact-quick__card--feature .contact-quick__label,
+.contact-quick__card--hero-secondary .contact-quick__label {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.contact-quick__title {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.contact-quick__card--small .contact-quick__title {
+  color: #0f172a;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.contact-quick__card--hero .contact-quick__title,
+.contact-quick__card--feature .contact-quick__title,
+.contact-quick__card--hero-secondary .contact-quick__title {
+  color: #ffffff;
+  font-size: 24px;
+  line-height: 1.25;
+  text-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.contact-quick__desc {
+  margin: 10px 0 0;
+  line-height: 1.65;
+}
+
+.contact-quick__card--small .contact-quick__desc {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.contact-quick__card--hero .contact-quick__desc,
+.contact-quick__card--feature .contact-quick__desc,
+.contact-quick__card--hero-secondary .contact-quick__desc {
+  color: rgba(255, 255, 255, 0.94);
+  font-size: 14px;
+}
+
+.contact-quick__icon-wrap {
+  width: 74px;
+  height: 74px;
+  flex-shrink: 0;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.contact-quick__icon {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.contact-quick__col--left-top .contact-quick__card--hero,
+.contact-quick__col--right-top .contact-quick__card--feature,
+.contact-quick__col--right-bottom .contact-quick__card--hero-secondary {
+  height: 100%;
+}
+
+@media (max-width: 1200px) {
+  .contact-quick__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact-quick__col--right-top,
+  .contact-quick__col--right-bottom {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 992px) {
+  .contact-quick__heading {
+    font-size: 26px;
+  }
+
+  .contact-quick__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-quick__card--hero,
+  .contact-quick__card--feature,
+  .contact-quick__card--hero-secondary {
+    min-height: 240px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-quick {
+    margin-top: 32px;
+  }
+
+  .contact-quick__header {
+    margin-bottom: 20px;
+  }
+
+  .contact-quick__heading {
+    font-size: 22px;
+  }
+
+  .contact-quick__intro {
+    font-size: 14px;
+  }
+
+  .contact-quick__card--small {
+    min-height: 108px;
+    padding: 18px 18px;
+  }
+
+  .contact-quick__card--small .contact-quick__title {
+    font-size: 18px;
+  }
+
+  .contact-quick__icon-wrap {
+    width: 64px;
+    height: 64px;
+  }
+
+  .contact-quick__icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .contact-quick__card--hero .contact-quick__content,
+  .contact-quick__card--feature .contact-quick__content,
+  .contact-quick__card--hero-secondary .contact-quick__content {
+    left: 20px;
+    right: 20px;
+    bottom: 18px;
+  }
+
+  .contact-quick__card--hero .contact-quick__title,
+  .contact-quick__card--feature .contact-quick__title,
+  .contact-quick__card--hero-secondary .contact-quick__title {
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 576px) {
+  .contact-quick__card--small {
+    gap: 12px;
+  }
+
+  .contact-quick__card--small .contact-quick__title {
+    font-size: 17px;
+  }
+
+  .contact-quick__card--small .contact-quick__desc {
+    font-size: 13px;
+  }
+
+  .contact-quick__icon-wrap {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+  }
+
+  .contact-quick__icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .contact-quick__card--hero,
+  .contact-quick__card--feature,
+  .contact-quick__card--hero-secondary {
+    min-height: 220px;
+  }
+
+  .contact-quick__card--hero .contact-quick__title,
+  .contact-quick__card--feature .contact-quick__title,
+  .contact-quick__card--hero-secondary .contact-quick__title {
+    font-size: 18px;
+  }
+
+  .contact-quick__card--hero .contact-quick__desc,
+  .contact-quick__card--feature .contact-quick__desc,
+  .contact-quick__card--hero-secondary .contact-quick__desc {
+    font-size: 13px;
+    line-height: 1.55;
+  }
+}

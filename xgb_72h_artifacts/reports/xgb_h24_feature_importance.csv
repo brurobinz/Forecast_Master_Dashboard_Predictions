@@ -1,0 +1,103 @@
+feature,importance,horizon
+total_consumption_mw_lag_24,0.34799922,24
+total_consumption_mw_lag_168,0.14182149,24
+total_consumption_mw_lag_1,0.08925716,24
+total_consumption_mw_lag_48,0.058606677,24
+is_sunday,0.031937804,24
+cos_hour,0.019467497,24
+is_friday,0.01825924,24
+total_consumption_mw_lag_72,0.017559873,24
+dayofweek,0.0143639,24
+temp_is_weekend_interaction,0.013552381,24
+total_consumption_mw_diff_24,0.010686456,24
+cos_dayofweek,0.008878696,24
+total_consumption_mw_pct_change_24,0.008169598,24
+Temperature,0.0075073447,24
+is_saturday,0.0073423213,24
+Visibility_lag_24,0.0070270565,24
+Humidity,0.0069153057,24
+cos_dayofyear,0.0067055034,24
+Wind,0.006674288,24
+temp_humidity_interaction,0.006518454,24
+cos_month,0.0065048058,24
+Wind_lag_1,0.006424573,24
+sin_dayofweek,0.0062710913,24
+sin_hour,0.005929543,24
+Wind_lag_24,0.005671678,24
+total_consumption_mw_diff_168,0.0056615965,24
+Wind Degree_lag_1,0.005248234,24
+is_monday,0.005159408,24
+total_consumption_mw_roll_min_24,0.005025872,24
+total_consumption_mw_lag_336,0.0048108506,24
+dayofyear,0.0041356874,24
+total_consumption_mw_roll_min_48,0.0038570142,24
+Temperature_lag_1,0.0036806695,24
+Cloud Cover_lag_1,0.0036366591,24
+total_consumption_mw_pct_change_1,0.0036342181,24
+month,0.003622987,24
+total_consumption_mw_diff_1,0.0033979903,24
+is_weekend,0.0033059784,24
+Humidity_lag_1,0.0032171053,24
+Wind Gust_lag_1,0.0031662353,24
+Humidity_lag_24,0.003128917,24
+total_consumption_mw_roll_min_168,0.003107895,24
+total_consumption_mw_roll_max_6,0.0030906058,24
+season_freq,0.0030333311,24
+total_consumption_mw_roll_min_72,0.002916291,24
+total_consumption_mw_roll_mean_168,0.0027739122,24
+day,0.0024148733,24
+total_consumption_mw_roll_max_12,0.0023835765,24
+temp_sq,0.0021920574,24
+sin_dayofyear,0.0021763497,24
+weekofyear,0.002066872,24
+total_consumption_mw_roll_max_3,0.0020224915,24
+total_consumption_mw_roll_std_72,0.0019177496,24
+quarter,0.0019021366,24
+Wind Gust,0.0018001876,24
+total_consumption_mw_roll_std_168,0.001790514,24
+total_consumption_mw_roll_min_3,0.0017696536,24
+Temperature_lag_24,0.0017335953,24
+total_consumption_mw_roll_std_48,0.0016482185,24
+total_consumption_mw_roll_mean_48,0.001641083,24
+total_consumption_mw_roll_min_12,0.0016087184,24
+Wind Degree_lag_24,0.0016061973,24
+total_consumption_mw_roll_mean_24,0.0015946703,24
+Precipitation,0.0015699102,24
+sin_month,0.0015442653,24
+total_consumption_mw_roll_max_168,0.0015304735,24
+total_consumption_mw_roll_mean_72,0.0014262687,24
+Weather_freq,0.0012842516,24
+Visibility_lag_1,0.0012738768,24
+total_consumption_mw_roll_max_48,0.0012388651,24
+total_consumption_mw_roll_max_24,0.0012221372,24
+total_consumption_mw_roll_max_72,0.0012056811,24
+total_consumption_mw_roll_std_24,0.0011577762,24
+Precipitation_lag_1,0.0011538077,24
+total_consumption_mw_roll_std_12,0.0011273095,24
+total_consumption_mw_lag_6,0.0011042068,24
+Wind Gust_lag_24,0.0010471515,24
+Wind Degree,0.0010332677,24
+total_consumption_mw_roll_mean_12,0.0010146048,24
+Cloud Cover_lag_24,0.0010122085,24
+total_consumption_mw_lag_25,0.0009944268,24
+Cloud Cover,0.0009891064,24
+total_consumption_mw_roll_min_6,0.00096483825,24
+total_consumption_mw_lag_26,0.0009323209,24
+Wind Direction_freq,0.00085645285,24
+total_consumption_mw_lag_12,0.00080457854,24
+Visibility,0.0007142157,24
+Precipitation_lag_24,0.0005729742,24
+rain_indicator,0.0002927686,24
+Chance of snow,0.0,24
+is_holiday,0.0,24
+Chance of snow_lag_1,0.0,24
+Chance of snow_lag_24,0.0,24
+Temperature_roll_mean_24,0.0,24
+Precipitation_roll_std_24,0.0,24
+Precipitation_roll_mean_24,0.0,24
+Humidity_roll_std_24,0.0,24
+Humidity_roll_mean_24,0.0,24
+Temperature_roll_std_24,0.0,24
+temp_is_holiday_interaction,0.0,24
+Wind_roll_mean_24,0.0,24
+Wind_roll_std_24,0.0,24

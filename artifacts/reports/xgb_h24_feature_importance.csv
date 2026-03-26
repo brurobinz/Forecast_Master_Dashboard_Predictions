@@ -1,0 +1,110 @@
+feature,importance,horizon
+total_consumption_mw_lag_24,0.30555546,24
+total_consumption_mw_lag_168,0.13757887,24
+total_consumption_mw_lag_1,0.12253391,24
+total_consumption_mw_lag_48,0.047150332,24
+is_sunday,0.021416292,24
+cos_hour,0.018367408,24
+is_friday,0.016922157,24
+total_consumption_mw_lag_72,0.015930746,24
+is_monday,0.013957518,24
+dayofweek,0.013435964,24
+total_consumption_mw_roll_max_6,0.011940921,24
+cos_month,0.010315842,24
+hour,0.00967015,24
+temp_is_weekend_interaction,0.009305566,24
+cos_dayofyear,0.0088514,24
+Humidity,0.008746969,24
+total_consumption_mw_diff_24,0.008262091,24
+total_consumption_mw_roll_min_24,0.007818502,24
+total_consumption_mw_diff_168,0.0075384355,24
+temp_humidity_interaction,0.007457576,24
+Wind_lag_24,0.0069664875,24
+Temperature,0.006723355,24
+sin_dayofweek,0.006458948,24
+is_saturday,0.006023625,24
+quarter,0.005912859,24
+Cloud Cover_lag_1,0.005905875,24
+total_consumption_mw_roll_mean_168,0.0057967966,24
+Wind_lag_1,0.0055934396,24
+total_consumption_mw_pct_change_24,0.0053101503,24
+total_consumption_mw_roll_min_48,0.0052707973,24
+Wind Gust_lag_1,0.0052595744,24
+total_consumption_mw_diff_1,0.0052214926,24
+Humidity_lag_24,0.0051899785,24
+Wind,0.0049229986,24
+total_consumption_mw_roll_min_72,0.004785782,24
+cos_dayofweek,0.0047734734,24
+total_consumption_mw_lag_336,0.0045040054,24
+total_consumption_mw_roll_max_12,0.004503648,24
+dayofyear,0.0037872496,24
+sin_hour,0.0037531382,24
+total_consumption_mw_roll_min_168,0.0034663314,24
+Wind Degree_lag_1,0.0032204601,24
+Humidity_lag_1,0.0031372253,24
+total_consumption_mw_pct_change_1,0.0030647556,24
+is_weekend,0.0030340778,24
+month,0.002800078,24
+Wind Degree_lag_24,0.0027010397,24
+total_consumption_mw_roll_mean_24,0.0026901271,24
+Temperature_lag_24,0.0025600735,24
+Temperature_lag_1,0.0024651855,24
+day,0.0024393704,24
+total_consumption_mw_roll_std_72,0.0023679913,24
+total_consumption_mw_roll_std_168,0.0022498716,24
+sin_dayofyear,0.002086615,24
+season_freq,0.0020429182,24
+total_consumption_mw_roll_std_48,0.0019089286,24
+weekofyear,0.0018781868,24
+total_consumption_mw_roll_std_24,0.0018689088,24
+sin_month,0.0017652968,24
+total_consumption_mw_roll_max_3,0.0017510742,24
+total_consumption_mw_roll_min_3,0.0015799806,24
+total_consumption_mw_roll_max_168,0.0015722603,24
+total_consumption_mw_roll_std_6,0.0015547392,24
+total_consumption_mw_roll_min_12,0.0015416435,24
+total_consumption_mw_roll_mean_3,0.001502112,24
+Precipitation_lag_1,0.0015017523,24
+total_consumption_mw_roll_mean_48,0.0014787253,24
+total_consumption_mw_roll_mean_72,0.0013957638,24
+Wind Gust,0.0013675495,24
+Cloud Cover,0.0013425064,24
+Precipitation,0.0013149143,24
+Visibility_lag_1,0.0013112512,24
+total_consumption_mw_roll_std_12,0.0012634671,24
+Wind Degree,0.0012406246,24
+Weather_freq,0.0012276164,24
+total_consumption_mw_lag_2,0.0012086823,24
+total_consumption_mw_roll_max_24,0.0011628077,24
+total_consumption_mw_roll_min_6,0.0011571106,24
+total_consumption_mw_roll_mean_6,0.0011471956,24
+total_consumption_mw_roll_mean_12,0.0011471693,24
+total_consumption_mw_lag_6,0.0011429829,24
+total_consumption_mw_lag_25,0.0011285695,24
+total_consumption_mw_roll_max_48,0.0010900038,24
+total_consumption_mw_roll_max_72,0.0010832758,24
+Visibility_lag_24,0.0010345017,24
+total_consumption_mw_lag_26,0.001000425,24
+total_consumption_mw_roll_std_3,0.00095823535,24
+total_consumption_mw_lag_3,0.00095795916,24
+total_consumption_mw_lag_12,0.00095425424,24
+Visibility,0.0009077132,24
+Wind Gust_lag_24,0.000906742,24
+Cloud Cover_lag_24,0.00086323125,24
+Wind Direction_freq,0.0008397187,24
+Precipitation_lag_24,0.0008209417,24
+temp_sq,0.000375275,24
+Chance of snow,0.0,24
+is_holiday,0.0,24
+Chance of snow_lag_24,0.0,24
+Chance of snow_lag_1,0.0,24
+Temperature_roll_mean_24,0.0,24
+Temperature_roll_std_24,0.0,24
+Precipitation_roll_std_24,0.0,24
+Precipitation_roll_mean_24,0.0,24
+Humidity_roll_std_24,0.0,24
+Humidity_roll_mean_24,0.0,24
+temp_is_holiday_interaction,0.0,24
+Wind_roll_std_24,0.0,24
+Wind_roll_mean_24,0.0,24
+rain_indicator,0.0,24
